@@ -1,0 +1,12 @@
+# Python backend specific
+server/.venv
+server/__pycache__/
+server/*.db
+server/.env
+
+# React frontend specific
+client/node_modules
+client/build
+
+# General
+.DS_Store

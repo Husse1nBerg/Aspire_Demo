@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background-color: #f0f2f5; /* Lighter, more professional background */
+  color: #1a202c;
+}
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #1a202c;
+  font-weight: 700;
+}
+
+/* Card Styling */
+.mui-card {
+  border: 1px solid #e0e0e0;
+}
+
+/* Log Box */
+.log-box {
+  height: 250px;
+  overflow-y: auto;
+  background-color: #1a202c; /* Dark console background */
+  color: #f0f0f0;
+  font-family: 'Fira Code', monospace;
+  padding: 1rem;
+  border-radius: 8px;
+}
+.log-message { font-size: 0.8rem; white-space: pre-wrap; }
+.log-agent_action { color: #61dafb; }
+.log-tool_end { color: #98c379; }
+
+/* KPI Card */
+.kpi-card { text-align: center; }
+.kpi-value { font-size: 2.25rem; font-weight: 700; color: #007BFF; }
+.kpi-label { color: #6c757d; text-transform: uppercase; font-size: 0.8rem; }
+
+/* Competitor Table */
+.competitor-table th { font-weight: 600 !important; background-color: #f8f9fa; }
+.rank-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 16px;
+  font-weight: 700;
+  color: #fff;
+  font-size: 0.8rem;
+}
+.rank-1 { background-color: #28a745; }
+.rank-2 { background-color: #ffc107; color: #212529 !important; }
+.rank-3 { background-color: #fd7e14; }
+.rank-other { background-color: #6c757d; }
+.our-price-row { background-color: #e7f3ff; }
+
+/* Integrations Widget */
+.integration-status { display: flex; align-items: center; gap: 8px; padding: 6px 0; }
+.status-indicator { width: 10px; height: 10px; border-radius: 50%; }
+.status-connected { background-color: #28a745; }
+
+/* Markdown Results */
+.markdown-results h3 { font-size: 1.2rem; margin-top: 1.5em; margin-bottom: 0.5em; border-bottom: 2px solid #e0e0e0; padding-bottom: 0.25em; }
+.markdown-results p { line-height: 1.6; }
